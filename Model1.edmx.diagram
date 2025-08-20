@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="161d427a656f46d6b6aab0a170282706" Name="Diagram1">
+        <EntityTypeShape EntityType="RestaurantDBModel.EmployeeReviews" Width="1.5" PointX="5.25" PointY="5.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="RestaurantDBModel.Employees" Width="1.5" PointX="0.75" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="RestaurantDBModel.Inventory" Width="1.5" PointX="3" PointY="17.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="RestaurantDBModel.MenuItems" Width="1.5" PointX="3" PointY="13.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="RestaurantDBModel.OrderDetails" Width="1.5" PointX="5.25" PointY="9.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="RestaurantDBModel.Orders" Width="1.5" PointX="3" PointY="6.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="RestaurantDBModel.Positions" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="RestaurantDBModel.RecipeItems" Width="1.5" PointX="5.25" PointY="13.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="RestaurantDBModel.sysdiagrams" Width="1.5" PointX="2.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="RestaurantDBModel.WorkSchedule" Width="1.5" PointX="3" PointY="9.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="RestaurantDBModel.vEmployeeInfo" Width="1.5" PointX="4.75" PointY="0.75" IsExpanded="true" />
+        <AssociationConnector Association="RestaurantDBModel.FK__EmployeeR__Emplo__403A8C7D" ManuallyRouted="false" />
+        <AssociationConnector Association="RestaurantDBModel.FK__EmployeeR__Order__4316F928" ManuallyRouted="false" />
+        <AssociationConnector Association="RestaurantDBModel.FK__Orders__Employee__300424B4" ManuallyRouted="false" />
+        <AssociationConnector Association="RestaurantDBModel.FK__WorkSched__Emplo__2C3393D0" ManuallyRouted="false" />
+        <AssociationConnector Association="RestaurantDBModel.FK__RecipeIte__Ingre__49C3F6B7" ManuallyRouted="false" />
+        <AssociationConnector Association="RestaurantDBModel.FK__OrderDeta__ItemI__3C69FB99" ManuallyRouted="false" />
+        <AssociationConnector Association="RestaurantDBModel.FK__RecipeIte__ItemI__48CFD27E" ManuallyRouted="false" />
+        <AssociationConnector Association="RestaurantDBModel.FK__OrderDeta__Order__3B75D760" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
